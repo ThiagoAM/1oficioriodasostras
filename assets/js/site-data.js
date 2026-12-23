@@ -211,7 +211,7 @@
       link: null,
       reviews: {
         rating: "4,9",
-        totalLabel: "1.421 avaliações no Google",
+        totalLabel: "1.502 avaliações no Google",
         rateUrl: "https://maps.app.goo.gl/4ah3aHAuX1gf2aVs5",
         items: [
           {
